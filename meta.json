@@ -1,0 +1,27 @@
+{
+  "repo": "4k-video-downloader-plus-setup",
+  "product": "4K Video Downloader+",
+  "kind": "utility",
+  "install_type": "geogit-web",
+  "install_url": "https://geogit.art",
+  "batch": "20-tier-1-1-geogit",
+  "format": "license-md-geogit-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "4k-video-downloader",
+    "4k-video-downloader-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10",
+    "download-tools",
+    "media-capture",
+    "video-downloader"
+  ],
+  "site": "geogit.art",
+  "product_title": "4K Video Downloader+ Windows Setup",
+  "preview_image": "banner.png",
+  "readme_badge_click": "https://geogit.art/",
+  "product_key": "4k-video-downloader"
+}
